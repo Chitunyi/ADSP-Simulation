@@ -49,7 +49,7 @@ Each script prints sanity-check values before plotting and saves the figure as a
 | `L` | 10 | Oversampling factor |
 | `alpha` | 0.35 | RRC roll-off |
 | `mod` | `'16QAM'` | Constellation (`'QPSK'`, `'16QAM'`, `'64QAM'`) |
-| `M_list` | `[1,100,1000]` | Coherent integration counts to sweep |
+| `M_list` | `[1,100,1000, 10000]` | Coherent integration counts to sweep |
 | `n_trials` | 200 | Monte Carlo repetitions |
 | `rrc_span` | 10 | RRC half-span in symbols |
 | `LN` *(property)* | `N*L` | Total samples per block |
